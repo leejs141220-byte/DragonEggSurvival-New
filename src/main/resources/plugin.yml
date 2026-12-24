@@ -1,0 +1,15 @@
+name: DragonEggSurvival
+version: 1.0.0
+main: dev.dragoneggsurvival.DragonEggSurvivalPlugin
+api-version: '26.3'
+author: DragonEggSurvival
+description: Korean-language Dragon Egg Survival game plugin
+commands:
+  des:
+    description: DragonEggSurvival admin and player commands
+    usage: /des
+    permission: dragoneggsurvival.admin
+permissions:
+  dragoneggsurvival.admin:
+    description: Allows administration of DragonEggSurvival
+    default: op
